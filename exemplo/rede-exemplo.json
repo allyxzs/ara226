@@ -1,0 +1,57 @@
+{
+  "pessoa_cuidada": "Dona Rosa (fictícia), 82 anos",
+  "cuidadores": [
+    {
+      "nome": "Marina (filha, fictícia)",
+      "relacao": "filha",
+      "max_horas_semana": 14,
+      "dias": [
+        "seg",
+        "ter",
+        "qua",
+        "qui",
+        "sex",
+        "sab",
+        "dom"
+      ],
+      "habilidades": [
+        "medicação",
+        "banho",
+        "companhia"
+      ]
+    },
+    {
+      "nome": "Paulo (filho, fictício)",
+      "relacao": "filho",
+      "max_horas_semana": 8,
+      "dias": [
+        "sab",
+        "dom",
+        "qua"
+      ],
+      "habilidades": [
+        "transporte",
+        "companhia",
+        "compras"
+      ]
+    }
+  ],
+  "tarefas": [
+    {
+      "nome": "Medicação da manhã",
+      "dia": "seg",
+      "inicio": "08:00",
+      "duracao_h": 0.5,
+      "habilidade": "medicação",
+      "prioridade": 3
+    },
+    {
+      "nome": "Compras da semana",
+      "dia": "sab",
+      "inicio": "09:00",
+      "duracao_h": 2,
+      "habilidade": "compras",
+      "prioridade": 2
+    }
+  ]
+}

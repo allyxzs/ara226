@@ -1,0 +1,8 @@
+[package]
+name = "ara226"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 226 — Cuidadores em Rede: apoio e coordenação para quem cuida de alguém, local e privado."
+license = "MIT"
+
+[dependencies]

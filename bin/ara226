@@ -1,0 +1,10 @@
+#!/bin/sh
+# Lançador do ARA 226 — Cuidadores em Rede (Rust, zero crates).
+set -eu
+RAIZ=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+BIN="$RAIZ/target/release/ara226"
+if [ -x "$BIN" ]; then
+  exec "$BIN" "$@"
+fi
+cd "$RAIZ"
+exec cargo run --release --quiet -- "$@"
